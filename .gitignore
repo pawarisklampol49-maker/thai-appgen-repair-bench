@@ -1,0 +1,36 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# node
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# raw runs: generated apps and full logs stay local; aggregated results/ is committed
+runs/
+generated/
+*.log
+
+# local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# helper scripts
+__pycache__/
+.venv/
+
+# infra state and variables (may hold secrets)
+infra/**/.terraform/
+infra/**/terraform.tfstate*
+infra/**/*.tfvars
+!infra/**/*.tfvars.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
